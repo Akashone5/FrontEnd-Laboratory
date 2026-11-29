@@ -1,6 +1,5 @@
 
-
-        async function getUniversities() {
+    async function getUniversities() {
 
     let country = document.getElementById("country").value.trim();
 
@@ -16,7 +15,7 @@
         return;
     }
 
-    message.innerHTML = "Fetching university data...";
+    message.innerHTML = "searching the galaxy with the speed of light for universities in " + country + "...";
 
     table.style.display = "none";
     data.innerHTML = "";
@@ -38,7 +37,7 @@
         });
 
         if (filtered.length === 0) {
-            message.innerHTML = "No universities found for " + country;
+            message.innerHTML = "No universities found for " + country + " as we check the universe, it seems there are no universities in " + country + ".";
             return;
         }
 
